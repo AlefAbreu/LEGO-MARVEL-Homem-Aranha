@@ -692,9 +692,15 @@ export class LegoGameEngine {
   }
 
   public switchCharacter() {
+    this.selectCharacter(
+      this.activeChar === CharacterId.SpiderMan ? CharacterId.Wukong : CharacterId.SpiderMan
+    );
+  }
+
+  public selectCharacter(nextChar: CharacterId) {
+    if (this.activeChar === nextChar) return;
     this.releaseSwing(false);
-    this.activeChar =
-      this.activeChar === CharacterId.SpiderMan ? CharacterId.Wukong : CharacterId.SpiderMan;
+    this.activeChar = nextChar;
 
     const targetPos = this.activeChar === CharacterId.Wukong ? this.wukongState.pos : this.spiderState.pos;
     // Bring ally gently closer if too far apart
