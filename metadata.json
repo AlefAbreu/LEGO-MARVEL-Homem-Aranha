@@ -1,0 +1,6 @@
+{
+  "name": "LEGO MARVEL: Homem-Aranha — Um Novo Dia",
+  "description": "Protótipo 3D jogável em estética LEGO com Homem-Aranha e Príncipe Macaco Sun Wukong explorando Nova York.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
